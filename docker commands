@@ -1,0 +1,59 @@
+docker images
+
+Will list all the images on your machine
+
+docker run -it ubuntu bash
+
+Will pull ubuntu from docker hub and launch a container using it and opens up the bash command line on that container
+
+docker start ubuntu
+
+Starts a stopped container
+
+docker stop ubuntu
+
+Stops a running container
+
+docker ps -a
+
+Lists all the containers stopped and running
+
+docker build
+
+Builds an image from a Docker file
+
+docker push
+
+Pushes an image or a repository to a registry
+
+docker exec
+
+Runs a command in a run-time container
+
+docker search
+
+Searches the Docker Images on Docker Hub
+
+docker attach
+
+Attaches to a running container
+
+docker commit
+
+Creates a new image from a running container
+
+docker rm <containerId>
+
+Removes the stopped container
+
+docker rmi <imageId>
+
+Removes a image
+
+docker image prune
+
+Removes all unused images
+
+docker container prune
+
+Will remove all the dangling or unused containers
